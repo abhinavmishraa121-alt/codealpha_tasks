@@ -1,0 +1,63 @@
+EXPLORATORY DATA ANALYSIS - RESTAURANT TIPS
+================================================
+Rows: 244
+Columns: 8
+
+Columns and data types:
+- total_bill: float64
+- tip: float64
+- sex: str
+- smoker: str
+- day: str
+- time: str
+- size: int64
+- tip_percent: float64
+
+Missing values:
+- total_bill: 0
+- tip: 0
+- sex: 0
+- smoker: 0
+- day: 0
+- time: 0
+- size: 0
+- tip_percent: 0
+
+Summary statistics:
+        total_bill     tip   sex smoker  day    time    size  tip_percent
+count       244.00  244.00   244    244  244     244  244.00       244.00
+unique         NaN     NaN     2      2    4       2     NaN          NaN
+top            NaN     NaN  Male     No  Sat  Dinner     NaN          NaN
+freq           NaN     NaN   157    151   87     176     NaN          NaN
+mean         19.79    3.00   NaN    NaN  NaN     NaN    2.57        16.08
+std           8.90    1.38   NaN    NaN  NaN     NaN    0.95         6.11
+min           3.07    1.00   NaN    NaN  NaN     NaN    1.00         3.56
+25%          13.35    2.00   NaN    NaN  NaN     NaN    2.00        12.91
+50%          17.80    2.90   NaN    NaN  NaN     NaN    2.00        15.48
+75%          24.13    3.56   NaN    NaN  NaN     NaN    3.00        19.15
+max          50.81   10.00   NaN    NaN  NaN     NaN    6.00        71.03
+
+Average total bill by day:
+day
+Fri     17.15
+Sat     20.44
+Sun     21.41
+Thur    17.68
+
+Average tip percentage by time:
+time
+Dinner    15.95
+Lunch     16.41
+
+Average tip percentage by smoker status:
+smoker
+No     15.93
+Yes    16.32
+
+Correlation between total bill and tip: 0.68
+
+Key findings:
+- Higher total bills generally receive higher tips.
+- Dinner bills are usually larger than lunch bills.
+- Weekend days contribute a large share of the records.
+- Tip percentage is more useful than tip amount for fair comparison.
